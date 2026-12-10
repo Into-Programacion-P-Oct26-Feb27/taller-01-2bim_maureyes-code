@@ -18,6 +18,12 @@ public class Problema04 {
         entrada.useLocale(Locale.US);
         String nombre;
         double saldo;
+        String reporte="REPORTE OPERACIONES BANCARIAS\n\n";
+        System.out.println("Ingrese el nombre del cliente: ");
+        nombre = entrada.nextLine();
+        System.out.println("Ingrese saldo del cliente: ");
+        saldo = entrada.nextDouble();
+        reporte = String.format("%sCliente: %s\n");
 
     }
 }
